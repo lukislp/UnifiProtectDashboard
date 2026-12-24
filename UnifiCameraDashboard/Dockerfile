@@ -21,7 +21,7 @@ COPY . .
 RUN dotnet publish "UnifiCameraDashboard.csproj" -c Release -o /app/publish -p:RestoreLockedMode=true
 
 # ---- Runtime Stage ----
-FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:48d998547a4ababd526e52f9d11420393ca8671648025978813ec7f46feae8b4 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:482bca7e7729e4a3231f67968b91a9ae167943e8d9f1c9b3e8f4ec0216c3afeb AS final
 WORKDIR /app
 
 # Install FFmpeg via apt (replaces the bundled Windows binaries)
